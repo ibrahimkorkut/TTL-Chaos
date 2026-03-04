@@ -37,7 +37,7 @@ By **rotating the TTL value every second (or faster)**, this tool makes it signi
 ### Usage
 Run the main script with administrator privileges:
 ```bash
-python dpi_ttl_changer.py
+python ttl_chaos.py
 ```
 
 ## 🛠️ How it Works
